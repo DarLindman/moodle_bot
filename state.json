@@ -11,6 +11,7 @@
   "b23f0c97506b8191"
  ],
  "keepalive": "2026-11-23",
+ "last_digest": "2026-11-29",
  "seen": {
   "1b4c66d8c639720b": {
    "announced": true,
@@ -47,12 +48,15 @@
    "due": 1795903140,
    "sent": []
   },
-  "627ce6a233c1d956": {
+  "613b1c5479f373d1": {
    "announced": true,
-   "due": 1795989540,
-   "sent": [
-    72
-   ]
+   "due": 1800050340,
+   "sent": []
+  },
+  "82471ffb9a45a71a": {
+   "announced": true,
+   "due": 1800050340,
+   "sent": []
   },
   "8a482494bc7efb2d": {
    "announced": true,
@@ -81,7 +85,9 @@
   "a3508d78c650d404": {
    "announced": true,
    "due": 1796158800,
-   "sent": []
+   "sent": [
+    72
+   ]
   },
   "b23f0c97506b8191": {
    "announced": true,
@@ -119,11 +125,6 @@
   "d732dea811617641": {
    "announced": true,
    "due": 1800655140,
-   "sent": []
-  },
-  "e16b966ae76a3e6d": {
-   "announced": true,
-   "due": 1796594280,
    "sent": []
   }
  },
