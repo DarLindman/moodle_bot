@@ -10,7 +10,7 @@
   "b23f0c97506b8191"
  ],
  "keepalive": "2026-12-18",
- "last_digest": "2026-12-13",
+ "last_digest": "2026-12-20",
  "seen": {
   "0d33804b2d9631b3": {
    "announced": true,
@@ -73,7 +73,9 @@
   "634c1520eb21eef5": {
    "announced": true,
    "due": 1797976740,
-   "sent": []
+   "sent": [
+    72
+   ]
   },
   "7b2ca054bb505225": {
    "announced": true,
