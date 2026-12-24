@@ -12,6 +12,15 @@
  "keepalive": "2026-12-18",
  "last_digest": "2026-12-20",
  "seen": {
+  "0b46c243347fef69": {
+   "announced": true,
+   "due": 1798092000,
+   "sent": [
+    72,
+    24,
+    3
+   ]
+  },
   "1b4c66d8c639720b": {
    "announced": true,
    "due": 1800050340,
