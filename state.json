@@ -12,6 +12,15 @@
  "keepalive": "2026-12-18",
  "last_digest": "2026-12-27",
  "seen": {
+  "012c26f16cb115f7": {
+   "announced": true,
+   "due": 1798621200,
+   "sent": [
+    72,
+    24,
+    3
+   ]
+  },
   "1b4c66d8c639720b": {
    "announced": true,
    "due": 1800050340,
@@ -47,6 +56,11 @@
    "due": 1800050340,
    "sent": []
   },
+  "3e238299794db468": {
+   "announced": true,
+   "due": 1800223140,
+   "sent": []
+  },
   "3e2e5d8a832dd97e": {
    "announced": true,
    "due": 1800050340,
@@ -61,6 +75,15 @@
    "announced": true,
    "due": 1800050340,
    "sent": []
+  },
+  "7862c678bf2cdcf0": {
+   "announced": true,
+   "due": 1798621200,
+   "sent": [
+    72,
+    24,
+    3
+   ]
   },
   "7b2ca054bb505225": {
    "announced": true,
