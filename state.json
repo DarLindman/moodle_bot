@@ -72,7 +72,7 @@
    "sent": []
   },
   "55836811e435c8d7": {
-   "announced": false,
+   "announced": true,
    "due": 1803851940,
    "sent": []
   },
@@ -165,7 +165,7 @@
    "sent": []
   },
   "dd80e2d89318933a": {
-   "announced": false,
+   "announced": true,
    "due": 1803850260,
    "sent": []
   },
