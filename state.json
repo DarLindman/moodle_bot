@@ -22,7 +22,7 @@
    ]
   },
   "05a2b25ec0c6ce27": {
-   "announced": false,
+   "announced": true,
    "due": 1803934800,
    "sent": []
   },
@@ -144,7 +144,7 @@
    "sent": []
   },
   "a509e421927667ca": {
-   "announced": false,
+   "announced": true,
    "due": 1800050340,
    "sent": []
   },
@@ -194,7 +194,7 @@
    "sent": []
   },
   "fff64177e257bdb0": {
-   "announced": false,
+   "announced": true,
    "due": 1799614800,
    "sent": []
   }
